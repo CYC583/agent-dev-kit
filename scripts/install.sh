@@ -208,4 +208,7 @@ done
 log_line ""
 log_line "---"
 log_line "**Summary:** ✅ $PASS_COUNT passed · ⏭️ $SKIP_COUNT skipped · ❌ $FAIL_COUNT failed"
-[ "$DRY_RUN" -eq 0 ] && echo "Report saved to: $LOG"
+if [ "$DRY_RUN" -eq 0 ]; then
+  echo "Report saved to: $LOG"
+fi
+[ "$FAIL_COUNT" -eq 0 ]
