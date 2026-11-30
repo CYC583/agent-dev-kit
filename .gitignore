@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+!codex/environment.example
+*.bak.*
+agent-dev-kit-report-*.md
+codex-setup-report*.md
+.active-*-run.json

@@ -1,0 +1,6 @@
+# Environment variable names only; do not commit real credentials.
+# Configure in the environment that launches Codex; this file is NOT automatically loaded.
+GITHUB_PAT_TOKEN=
+# Optional (Context7 works anonymously with rate limits):
+CONTEXT7_API_KEY=
+# OAuth handled by: codex mcp login <supabase|expo|figma|sentry|stripe>
